@@ -1,0 +1,10 @@
+path: /Users/savage/PycharmProjects/logo/data/apple
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1
+names:
+  0: apple_logo
+

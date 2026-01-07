@@ -1,0 +1,7 @@
+model: apple_logo_v2.pt
+imgsz: 640
+conf: 0.15
+iou: 0.6
+max_det: 3
+device: cpu
+

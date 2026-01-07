@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# YOLO / ML
+runs/
+*.pt
+yolov8*.pt
+
+# Datasets (keep only apple)
+data/apple_dino/
+data/apple_raw/
+data/web_images_ddg/
+
+# System
+.DS_Store
+.idea/
+EOF
